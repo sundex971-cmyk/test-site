@@ -1,0 +1,180 @@
+/* ОБЩИЕ СТИЛИ */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f2f2f2, #e6e6e6);
+}
+
+.page {
+    width: 90%;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    backdrop-filter: blur(3px);
+}
+
+/* ШАПКА */
+.header {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: #c62828;
+}
+
+.header img {
+    width: 200px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.header img:hover {
+    transform: scale(1.1);
+}
+
+/* ОСНОВНАЯ ЧАСТЬ */
+.main {
+    display: flex;
+    min-height: 100vh; 
+}
+
+/* МЕНЮ */
+.menu {
+    width: 25%;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+.menu h3 {
+    margin-top: 0;
+}
+
+.menu ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.menu li {
+    margin-bottom: 15px;
+}
+
+/* ПСЕВДОКЛАССЫ */
+.menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #c62828;
+    text-decoration: underline;
+}
+
+.menu a:visited {
+    color: #6a1b9a;
+}
+
+.menu a:active {
+    color: black;
+}
+
+/* КОНТЕНТ */
+.content {
+    width: 75%;
+    padding: 25px;
+}
+
+.content h2 {
+    color: #c62828;
+}
+
+.content p {
+    text-align: justify;
+    line-height: 1.6;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.6s;
+}
+
+.content p.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+body.index {
+    background: url("images/index_bg.jpg") center / cover no-repeat fixed;
+}
+
+body.history {
+    background: url("images/history_bg.jpg") center / cover no-repeat fixed;
+}
+
+body.culture {
+    background: url("images/culture_bg.jpg") center / cover no-repeat fixed;
+}
+
+body.economy {
+    background: url("images/economy_bg.jpg") center / cover no-repeat fixed;
+}
+
+body.map {
+    background: url("images/map_bg.jpg") center / cover no-repeat fixed;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    transform: scale(0.9);
+    opacity: 0;
+}
+
+#result.show {
+    opacity: 1;
+    transform: scale(1);
+    transition: all 0.4s ease;
+    color: #c62828;
+}
+
+.animate {
+    opacity: 1;
+    transform: scale(1.1);
+    color: #c62828;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #c62828;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #8e0000;
+    transform: scale(1.05);
+}
+
+.zoom {
+    transform: scale(1.5);
+    transition: 0.3s;
+}
+
+label {
+    display: inline-block;
+    margin: 3px 0;
+    padding: 3px 6px;
+}
+
+.correct {
+    background-color: #c8e6c9;
+    border-radius: 5px;
+}
+
+.wrong {
+    background-color: #ffcdd2;
+    border-radius: 5px;
+}

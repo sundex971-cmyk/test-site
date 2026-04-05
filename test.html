@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тест по Китаю</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="test.js"></script>
+    <script defer src="scripts.js"></script>
+</head>
+
+<body class="index">
+
+<div class="page">
+
+    <div class="header">
+        <img src="images/china_flag.jpg" alt="Флаг Китая">
+        <img src="images/china_main.jpg" alt="Китай">
+    </div>
+
+    <div class="main">
+
+        <div class="menu">
+            <h3>Содержание</h3>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="history.html">История</a></li>
+                <li><a href="culture.html">Культура</a></li>
+                <li><a href="economy.html">Экономика</a></li>
+                <li><a href="map.html">Карта Китая</a></li>
+                <li><a href="test.html">Тест</a></li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h2>Большой тест по Китаю</h2>
+
+            <form id="chinaTest" method="post" action="test.php" onsubmit="return validateForm()">
+
+                <!-- 1 -->
+                <p>1. Столица Китая:</p>
+                <label><input type="radio" name="q1" value="0" onclick="checkAnswer(1, this)"> Шанхай</label><br>
+                <label><input type="radio" name="q1" value="1" onclick="checkAnswer(1, this)"> Пекин</label><br>
+                <label><input type="radio" name="q1" value="0" onclick="checkAnswer(1, this)"> Гонконг</label><br>
+                <p id="feedback1"></p>
+
+                <!-- 2 -->
+                <p>2. Население Китая примерно:</p>
+                <label><input type="radio" name="q2" value="1" onclick="checkAnswer(2, this)"> 1.4 млрд</label><br>
+                <label><input type="radio" name="q2" value="0" onclick="checkAnswer(2, this)"> 500 млн</label><br>
+                <label><input type="radio" name="q2" value="0" onclick="checkAnswer(2, this)"> 200 млн</label><br>
+                <p id="feedback2"></p>
+
+                <!-- 3 -->
+                <p>3. Великая Китайская стена была построена для:</p>
+                <label><input type="radio" name="q3" value="1" onclick="checkAnswer(3, this)"> Защиты от кочевников</label><br>
+                <label><input type="radio" name="q3" value="0" onclick="checkAnswer(3, this)"> Туризма</label><br>
+                <label><input type="radio" name="q3" value="0" onclick="checkAnswer(3, this)"> Торговли</label><br>
+                <p id="feedback3"></p>
+
+                <!-- 4 -->
+                <p>4. Валюта Китая:</p>
+                <label><input type="radio" name="q4" value="0" onclick="checkAnswer(4, this)"> Йена</label><br>
+                <label><input type="radio" name="q4" value="1" onclick="checkAnswer(4, this)"> Юань</label><br>
+                <label><input type="radio" name="q4" value="0" onclick="checkAnswer(4, this)"> Бат</label><br>
+                <p id="feedback4"></p>
+
+                <!-- 5 -->
+                <p>5. Самая длинная река Китая:</p>
+                <label><input type="radio" name="q5" value="1" onclick="checkAnswer(5, this)"> Янцзы</label><br>
+                <label><input type="radio" name="q5" value="0" onclick="checkAnswer(5, this)"> Хуанхэ</label><br>
+                <label><input type="radio" name="q5" value="0" onclick="checkAnswer(5, this)"> Меконг</label><br>
+                <p id="feedback5"></p>
+
+                <!-- 6 -->
+                <p>6. Китайская философия связана с именем:</p>
+                <label><input type="radio" name="q6" value="1" onclick="checkAnswer(6, this)"> Конфуций</label><br>
+                <label><input type="radio" name="q6" value="0" onclick="checkAnswer(6, this)"> Платон</label><br>
+                <label><input type="radio" name="q6" value="0" onclick="checkAnswer(6, this)"> Ньютон</label><br>
+                <p id="feedback6"></p>
+
+                <!-- 7 -->
+                <p>7. Китай является:</p>
+                <label><input type="radio" name="q7" value="1" onclick="checkAnswer(7, this)"> Социалистическим государством</label><br>
+                <label><input type="radio" name="q7" value="0" onclick="checkAnswer(7, this)"> Монархией</label><br>
+                <label><input type="radio" name="q7" value="0" onclick="checkAnswer(7, this)"> Федерацией штатов</label><br>
+                <p id="feedback7"></p>
+
+                <!-- 8 -->
+                <p>8. Китай известен изобретением:</p>
+                <label><input type="radio" name="q8" value="1" onclick="checkAnswer(8, this)"> Бумаги</label><br>
+                <label><input type="radio" name="q8" value="0" onclick="checkAnswer(8, this)"> Паровоза</label><br>
+                <label><input type="radio" name="q8" value="0" onclick="checkAnswer(8, this)"> Телевизора</label><br>
+                <p id="feedback8"></p>
+
+                <!-- 9 -->
+                <p>9. Самый крупный город Китая:</p>
+                <label><input type="radio" name="q9" value="1" onclick="checkAnswer(9, this)"> Шанхай</label><br>
+                <label><input type="radio" name="q9" value="0" onclick="checkAnswer(9, this)"> Пекин</label><br>
+                <label><input type="radio" name="q9" value="0" onclick="checkAnswer(9, this)"> Ухань</label><br>
+                <p id="feedback9"></p>
+
+                <!-- 10 -->
+                <p>10. Китай расположен в:</p>
+                <label><input type="radio" name="q10" value="1" onclick="checkAnswer(10, this)"> Восточной Азии</label><br>
+                <label><input type="radio" name="q10" value="0" onclick="checkAnswer(10, this)"> Европе</label><br>
+                <label><input type="radio" name="q10" value="0" onclick="checkAnswer(10, this)"> Южной Америке</label><br>
+                <p id="feedback10"></p>
+
+                <br><br>
+
+                <button type="submit">Отправить тест</button>
+                <button type="reset" onclick="resetFeedback()">Очистить</button>
+
+            </form>
+
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

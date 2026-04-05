@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Litvinschi Roman">
+    <meta name="description" content="Карта Китая">
+    <meta name="keywords" content="лабораторная работа, Китай, CSS">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+
+    <title>Карта Китая</title>
+    <script defer src="test.js"></script>
+</head>
+
+<body class="map">
+
+<div class="page">
+
+    <!-- ШАПКА -->
+    <div class="header">
+        <img src="images/pekin_map.jpg" alt="Карта Китая">
+        <img src="images/sanhai_map.jpg" alt="Города Китая">
+    </div>
+
+    <!-- ОСНОВНАЯ ЧАСТЬ -->
+    <div class="main">
+
+        <!-- МЕНЮ -->
+        <div class="menu">
+            <h3>Содержание</h3>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="history.html">История</a></li>
+                <li><a href="culture.html">Культура</a></li>
+                <li><a href="economy.html">Экономика</a></li>
+                <li><a href="map.html">Карта Китая</a></li>
+                <li><a href="test.html">Тест</a></li>
+            </ul>
+        </div>
+
+        <!-- КОНТЕНТ -->
+        <div class="content">
+            <h2>Интерактивная карта Китая</h2>
+
+            <p>
+                Ниже представлена карта Китая с кликабельными городами.
+                При нажатии на регион вы будете перенаправлены
+                на страницу с дополнительной информацией.
+            </p>
+
+            <img src="images/china_map.jpg"
+                 alt="Карта Китая"
+                 usemap="#chinamap"
+                 style="max-width: 100%; display: block; margin: 20px auto;">
+
+            <!-- КАРТА С ОБЛАСТЯМИ -->
+            <map name="chinamap">
+                <area shape="circle"
+                      coords="371,167,10"
+                      href="https://ru.wikipedia.org/wiki/Пекин"
+                      alt="Пекин">
+
+                <area shape="circle"
+                      coords="434,262,10"
+                      href="https://ru.wikipedia.org/wiki/Шанхай"
+                      alt="Шанхай">
+
+                <area shape="circle"
+                      coords="254,345,10"
+                      href="https://ru.wikipedia.org/wiki/Куньмин"
+                      alt="Куньмин">
+            </map>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
